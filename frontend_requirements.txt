@@ -1,0 +1,4 @@
+streamlit==1.27.0           # Frontend UI
+requests==2.32.0            # To call backend APIs
+Pillow==10.2.0              # Image upload / display
+numpy==1.27.6               # Optional, for image preprocessing
